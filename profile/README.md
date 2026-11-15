@@ -116,17 +116,17 @@ We build privacy-first, zero-trust infrastructure engineered for extreme operati
     <td width="50%" valign="top" colspan="2">
       <h3><a href="https://gexiro.com/en/products/content-guardian-pro">Content Guardian</a> <code>CONTENT GUARDIAN // WP-SEC</code></h3>
       <p>
-        <img src="https://img.shields.io/badge/Status-Live_(v3.3.4)-10B981?style=flat-square" alt="Status: Live (v3.3.4)">
-        <a href="https://wordpress.org/plugins/gexiro-content-protection/"><img src="https://img.shields.io/badge/WordPress.org-Verified_(v3.3.4)-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress.org Verified"></a>
+        <img src="https://img.shields.io/badge/Status-Live_(v3.3.6)-10B981?style=flat-square" alt="Status: Live (v3.3.6)">
+        <a href="https://wordpress.org/plugins/gexiro-content-protection/"><img src="https://img.shields.io/badge/WordPress.org-Verified_(v3.3.6)-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress.org Verified"></a>
         <img src="https://img.shields.io/badge/Edition-Free_%2B_Commercial_Pro-0284C7?style=flat-square" alt="Free + Commercial Pro">
       </p>
-      <p><b>WordPress content, image, anti-scraping & AI bot protection suite.</b></p>
+      <p><b>WordPress content, image, anti-scraping & AI bot protection suite (PHP 7.4–8.4).</b></p>
       <ul>
-        <li>Article, text, image & print copyright protection with form-input safety</li>
-        <li>Automated bulk content scraper and AI training bot defense</li>
+        <li>Article, text, image & print copyright protection with form-input safety and Site Exposure Self-Audit</li>
+        <li>Automated REST API, WooCommerce Store API, RSS feed & AI training bot defense</li>
         <li>Invisible ownership watermarking, admin leak verifier & flexible domain plans</li>
       </ul>
-      <p><sub><a href="https://wordpress.org/plugins/gexiro-content-protection/">WordPress.org Directory</a> · <a href="https://github.com/gexiro-global/.github/blob/main/releases/content-guardian-v3.3.4.md">Release Notes v3.3.4</a> · <a href="https://gexiro.com/content-guardian/content-guardian-free-latest.zip">Free GPL-2.0 ZIP</a> · <a href="https://gexiro.com/en/products/content-guardian-pro">Pro & Live Sandbox</a></sub></p>
+      <p><sub><a href="https://wordpress.org/plugins/gexiro-content-protection/">WordPress.org Directory</a> · <a href="https://github.com/gexiro-global/.github/blob/main/releases/content-guardian-v3.3.6.md">Release Notes v3.3.6</a> · <a href="https://gexiro.com/en/tools/wordpress-exposure-check">Free Exposure Check</a> · <a href="https://gexiro.com/en/guides">Hardening Guides</a> · <a href="https://gexiro.com/content-guardian/content-guardian-free-latest.zip?v=3.3.6">Free GPL-2.0 ZIP</a> · <a href="https://gexiro.com/en/products/content-guardian-pro">Pro & Live Sandbox</a></sub></p>
     </td>
   </tr>
 </table>
