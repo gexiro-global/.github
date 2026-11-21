@@ -114,19 +114,19 @@ We build privacy-first, zero-trust infrastructure engineered for extreme operati
   </tr>
   <tr>
     <td width="50%" valign="top" colspan="2">
-      <h3><a href="https://gexiro.com/en/products/content-guardian-pro">Content Guardian</a> <code>CONTENT GUARDIAN // WP-SEC</code></h3>
+      <h3><a href="https://github.com/gexiro-global/content-guardian-wp">Content Guardian</a> <code>CONTENT GUARDIAN // WP-SEC</code></h3>
       <p>
-        <img src="https://img.shields.io/badge/Status-Live_(v3.3.6)-10B981?style=flat-square" alt="Status: Live (v3.3.6)">
-        <a href="https://wordpress.org/plugins/gexiro-content-protection/"><img src="https://img.shields.io/badge/WordPress.org-Verified_(v3.3.6)-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress.org Verified"></a>
-        <img src="https://img.shields.io/badge/Edition-Free_%2B_Commercial_Pro-0284C7?style=flat-square" alt="Free + Commercial Pro">
+        <img src="https://img.shields.io/badge/Status-Live_(v3.3.7)-10B981?style=flat-square" alt="Status: Live (v3.3.7)">
+        <a href="https://wordpress.org/plugins/gexiro-content-protection/"><img src="https://img.shields.io/badge/WordPress.org-Verified_(v3.3.7)-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress.org Verified"></a>
+        <img src="https://img.shields.io/badge/Edition-GPLv2_Free_%2B_Commercial_Pro-0284C7?style=flat-square" alt="GPLv2 Free + Commercial Pro">
       </p>
-      <p><b>WordPress content, image, anti-scraping & AI bot protection suite (PHP 7.4–8.4).</b></p>
+      <p><b>WordPress & WooCommerce anti-scraping, AI bot & content protection suite (PHP 7.4–8.4) + CLI Auditor.</b></p>
       <ul>
-        <li>Article, text, image & print copyright protection with form-input safety and Site Exposure Self-Audit</li>
-        <li>Automated REST API, WooCommerce Store API, RSS feed & AI training bot defense</li>
-        <li>Invisible ownership watermarking, admin leak verifier & flexible domain plans</li>
+        <li>Open-source GPLv2 browser shield + WP-Admin Site Exposure Self-Audit & Python 3 read-only CLI auditor (<code>content-guardian-wp</code>)</li>
+        <li>Localized free live scanners (EN/DE/PL) for REST API, WooCommerce Store API, RSS feeds & AI crawler directives</li>
+        <li>Commercial Pro adds automated REST/RSS excerpting, W3C TDM-Reservation headers, invisible watermarking & IP rate limits</li>
       </ul>
-      <p><sub><a href="https://wordpress.org/plugins/gexiro-content-protection/">WordPress.org Directory</a> · <a href="https://github.com/gexiro-global/.github/blob/main/releases/content-guardian-v3.3.6.md">Release Notes v3.3.6</a> · <a href="https://gexiro.com/en/tools/wordpress-exposure-check">Free Exposure Check</a> · <a href="https://gexiro.com/en/guides">Hardening Guides</a> · <a href="https://gexiro.com/content-guardian/content-guardian-free-latest.zip?v=3.3.6">Free GPL-2.0 ZIP</a> · <a href="https://gexiro.com/en/products/content-guardian-pro">Pro & Live Sandbox</a></sub></p>
+      <p><sub><a href="https://github.com/gexiro-global/content-guardian-wp">GitHub Repo & CLI</a> · <a href="https://wordpress.org/plugins/gexiro-content-protection/">WordPress.org Directory</a> · <a href="https://github.com/gexiro-global/.github/blob/main/releases/content-guardian-v3.3.7.md">Release Notes v3.3.7</a> · <a href="https://gexiro.com/en/tools/wordpress-exposure-check">WordPress Check</a> · <a href="https://gexiro.com/en/tools/woocommerce-scraping-check">WooCommerce Check</a> · <a href="https://gexiro.com/en/tools/ai-crawler-robots-check">AI Bot Check</a> · <a href="https://gexiro.com/en/guides">Hardening Guides</a> · <a href="https://gexiro.com/en/products/content-guardian-pro">Pro & Live Sandbox</a></sub></p>
     </td>
   </tr>
 </table>
@@ -141,6 +141,7 @@ Small, focused, permissively licensed tools maintained in the open. Each project
 
 | Tool / Repository | Language | License | Focus & Topics | Description |
 | :--- | :---: | :---: | :--- | :--- |
+| [**content-guardian-wp**](https://github.com/gexiro-global/content-guardian-wp) | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![License](https://img.shields.io/badge/License-GPLv2-10B981?style=flat-square) | ![WordPress](https://img.shields.io/badge/Topic-WordPress-21759B?style=flat-square) ![WooCommerce](https://img.shields.io/badge/Topic-WooCommerce-96588A?style=flat-square) | Content Guardian open-source WordPress & WooCommerce anti-scraping plugin (v3.3.7) plus zero-dependency Python 3 CLI auditor for REST API, Store API, RSS & AI crawlers. |
 | [**llm-security-gates**](https://github.com/gexiro-global/llm-security-gates) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) | ![AI Security](https://img.shields.io/badge/Topic-AI_Security-blue?style=flat-square) ![LLM](https://img.shields.io/badge/Topic-LLM-purple?style=flat-square) | Python security gates for LLM systems: prompt-injection filtering, model-artifact scanning, and garak-based red-team scoring. |
 | [**patch-gate**](https://github.com/gexiro-global/patch-gate) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-4E2A8E?style=flat-square&logo=gnu-bash&logoColor=white) | ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) | ![CI/CD Security](https://img.shields.io/badge/Topic-CI%2FCD_Security-blue?style=flat-square) ![Sandbox](https://img.shields.io/badge/Topic-Sandbox-orange?style=flat-square) | Policy-gated preflight for applying untrusted unified diffs in CI and agent sandboxes: gate paths against escape/symlink/deny rules, `git apply --check`, then apply. Fails closed. |
 | [**csaf-check**](https://github.com/gexiro-global/csaf-check) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square) | ![CSAF 2.0](https://img.shields.io/badge/Topic-CSAF_2.0-blue?style=flat-square) ![VEX](https://img.shields.io/badge/Topic-VEX-red?style=flat-square) | Python API and CLI to validate CSAF 2.0 security advisories and VEX documents (`@secvisogram/csaf-validator-lib`), with CI-friendly unavailable-validator handling. |
