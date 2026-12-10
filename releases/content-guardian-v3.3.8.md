@@ -3,9 +3,9 @@
 **Publisher:** Gexiro Global Enterprises Ltd (`@gexiro`, Gibraltar)  
 **Free Edition Version:** `3.3.8` (`GPL-2.0-or-later`, `$0`)  
 **Pro Edition Version:** `3.3.7` (Commercial `Ed25519`-signed build)  
-**Compatibility:** WordPress `6.2 – 7.1.5` | PHP `7.4 – 8.4`  
+**Compatibility:** WordPress `6.2 – 7.2` | PHP `7.4 – 8.4`  
 **Open-Source Repository & Exposure CLI:** [gexiro-global/content-guardian-wp](https://github.com/gexiro-global/content-guardian-wp)  
-**GitHub Release v3.3.8 ZIP (`SHA-256: 250022b7d69449548b7326a46496953a797b9a714febad73763889bc5911ad1f`):** [v3.3.8 Release](https://github.com/gexiro-global/content-guardian-wp/releases/tag/v3.3.8)  
+**GitHub Release v3.3.8 ZIP (`SHA-256: 1edf466de4922bb237d9b941bd22edcbc892c16fb9db987c4fd4437c1fe9ac82`):** [v3.3.8 Release](https://github.com/gexiro-global/content-guardian-wp/releases/tag/v3.3.8)  
 **Direct Edge ZIP:** [https://gexiro.com/content-guardian/content-guardian-free-latest.zip?v=3.3.8](https://gexiro.com/content-guardian/content-guardian-free-latest.zip?v=3.3.8)  
 **WordPress.org Plugin Directory:** [https://wordpress.org/plugins/gexiro-content-protection/](https://wordpress.org/plugins/gexiro-content-protection/) *(currently `v3.3.7`, `v3.3.8` SVN commit staged)*  
 **Product Page, Pro Checkout & Live WP-Admin Sandbox:** [https://gexiro.com/en/products/content-guardian-pro](https://gexiro.com/en/products/content-guardian-pro)
