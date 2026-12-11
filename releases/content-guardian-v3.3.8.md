@@ -5,9 +5,9 @@
 **Pro Edition Version:** `3.3.7` (Commercial `Ed25519`-signed build)  
 **Compatibility:** WordPress `6.2 – 7.2` | PHP `7.4 – 8.4`  
 **Open-Source Repository & Exposure CLI:** [gexiro-global/content-guardian-wp](https://github.com/gexiro-global/content-guardian-wp)  
-**GitHub Release v3.3.8 ZIP (`SHA-256: 1edf466de4922bb237d9b941bd22edcbc892c16fb9db987c4fd4437c1fe9ac82`):** [v3.3.8 Release](https://github.com/gexiro-global/content-guardian-wp/releases/tag/v3.3.8)  
+**GitHub Release v3.3.8 ZIP (`SHA-256: b74ee2bfdf3ec2860e069534fd360b98e9c7ebf6a9529cf2e1cdbc2439d9f40c`):** [v3.3.8 Release](https://github.com/gexiro-global/content-guardian-wp/releases/tag/v3.3.8)  
 **Direct Edge ZIP:** [https://gexiro.com/content-guardian/content-guardian-free-latest.zip?v=3.3.8](https://gexiro.com/content-guardian/content-guardian-free-latest.zip?v=3.3.8)  
-**WordPress.org Plugin Directory:** [https://wordpress.org/plugins/gexiro-content-protection/](https://wordpress.org/plugins/gexiro-content-protection/) *(currently `v3.3.7`, `v3.3.8` SVN commit staged)*  
+**WordPress.org Plugin Directory:** [https://wordpress.org/plugins/gexiro-content-protection/](https://wordpress.org/plugins/gexiro-content-protection/) *(live on WordPress.org SVN r3861139, Tested up to WP 7.2)*  
 **Product Page, Pro Checkout & Live WP-Admin Sandbox:** [https://gexiro.com/en/products/content-guardian-pro](https://gexiro.com/en/products/content-guardian-pro)
 
 ---
