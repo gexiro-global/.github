@@ -117,7 +117,7 @@ We build privacy-first, zero-trust infrastructure engineered for extreme operati
       <h3><a href="https://github.com/gexiro-global/content-guardian-wp">Content Guardian</a> <code>CONTENT GUARDIAN // WP-SEC</code></h3>
       <p>
         <a href="https://github.com/gexiro-global/content-guardian-wp/releases/tag/v3.3.8"><img src="https://img.shields.io/badge/GitHub_Release-Free_v3.3.8-10B981?style=flat-square" alt="GitHub Release Free v3.3.8"></a>
-        <a href="https://wordpress.org/plugins/gexiro-content-protection/"><img src="https://img.shields.io/badge/WordPress.org-Verified_(v3.3.7)-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress.org Verified"></a>
+        <a href="https://wordpress.org/plugins/gexiro-content-protection/"><img src="https://img.shields.io/badge/WordPress.org-Verified_(v3.3.8)-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress.org Verified"></a>
         <img src="https://img.shields.io/badge/Edition-GPLv2_Free_%2B_Commercial_Pro-0284C7?style=flat-square" alt="GPLv2 Free + Commercial Pro">
       </p>
       <p><b>WordPress & WooCommerce anti-scraping, AI bot & content protection suite (PHP 7.4–8.4) + CLI Auditor.</b></p>
