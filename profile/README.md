@@ -40,16 +40,18 @@ We build privacy-first, zero-trust infrastructure engineered for extreme operati
     <td width="50%" valign="top">
       <h3><a href="https://ghostbill.org">GhostBill</a> <code>GHOSTBILL // XMR</code></h3>
       <p>
-        <img src="https://img.shields.io/badge/Status-Live-10B981?style=flat-square" alt="Status: Live">
+        <img src="https://img.shields.io/badge/Release-v1.3--rc4-FF6B2D?style=flat-square" alt="Release: v1.3-rc4">
+        <img src="https://img.shields.io/badge/Model-Open_Core_(AGPL--3.0)-00C2A8?style=flat-square" alt="Open Core AGPL-3.0">
         <img src="https://img.shields.io/badge/Privacy-Tor--Native-7D4698?style=flat-square" alt="Tor-Native">
         <img src="https://img.shields.io/badge/Asset-Monero_(XMR)-FF6600?style=flat-square" alt="Monero">
       </p>
       <p><b>Non-custodial Monero payment processor with recurring billing.</b></p>
       <ul>
-        <li>Zero transaction fees & self-hosted architecture</li>
-        <li>Tor-native payment routing and private verification</li>
+        <li>53 API route endpoints, 22 webhook events (HMAC-SHA256 v2), CLI & Python SDK</li>
+        <li>Tor-native payment routing, AES-256-GCM AAD view keys, 10-block reorg guard</li>
         <li>The only XMR processor with full subscription lifecycle management</li>
       </ul>
+      <p><sub><a href="https://ghostbill.org">Live Site</a> · <a href="https://ghostbill.org/pricing">Pricing</a> · <a href="https://ghostbill.org/security">Security</a> · <a href="https://github.com/gexiro-global/ghostbill">Repository</a></sub></p>
     </td>
   </tr>
   <tr>
