@@ -47,11 +47,11 @@ We build privacy-first, zero-trust infrastructure engineered for extreme operati
       </p>
       <p><b>Non-custodial Monero payment processor with recurring billing.</b></p>
       <ul>
-        <li>53 API route endpoints, 22 webhook events (HMAC-SHA256 v2), CLI & Python SDK</li>
-        <li>Tor-native payment routing, AES-256-GCM AAD view keys, 10-block reorg guard</li>
-        <li>The only XMR processor with full subscription lifecycle management</li>
+        <li>53 API route endpoints, 22 webhook events (HMAC-SHA256 v2), CLI, Python & Node.js/TS SDKs</li>
+        <li>Official WooCommerce (HPOS/Blocks) & WHMCS 8.x gateway integrations with 0% transaction fees</li>
+        <li>Tor-native payment routing, AES-256-GCM AAD view keys & 10-block reorg guard</li>
       </ul>
-      <p><sub><a href="https://ghostbill.org">Live Site</a> · <a href="https://ghostbill.org/pricing">Pricing</a> · <a href="https://ghostbill.org/security">Security</a> · <a href="https://github.com/gexiro-global/ghostbill">Repository</a></sub></p>
+      <p><sub><a href="https://ghostbill.org">Live Site</a> · <a href="https://ghostbill.org/demo">Live Demo</a> · <a href="https://ghostbill.org/pricing">Pricing</a> · <a href="https://ghostbill.org/security">Security</a> · <a href="https://github.com/gexiro-global/ghostbill">Repository</a></sub></p>
     </td>
   </tr>
   <tr>
