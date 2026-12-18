@@ -41,6 +41,7 @@ We build privacy-first, zero-trust infrastructure engineered for extreme operati
       <h3><a href="https://ghostbill.org">GhostBill</a> <code>GHOSTBILL // XMR</code></h3>
       <p>
         <img src="https://img.shields.io/badge/Release-v1.3.0_GA-10B981?style=flat-square" alt="Release: v1.3.0 GA">
+        <img src="https://img.shields.io/pypi/v/ghostbill?style=flat-square&color=3B82F6&label=PyPI" alt="PyPI: ghostbill">
         <img src="https://img.shields.io/badge/Model-Open_Core_(AGPL--3.0)-00C2A8?style=flat-square" alt="Open Core AGPL-3.0">
         <img src="https://img.shields.io/badge/Privacy-Tor--Native-7D4698?style=flat-square" alt="Tor-Native">
         <img src="https://img.shields.io/badge/Asset-Monero_(XMR)-FF6600?style=flat-square" alt="Monero">
@@ -51,7 +52,7 @@ We build privacy-first, zero-trust infrastructure engineered for extreme operati
         <li>Official WooCommerce (HPOS/Blocks) & WHMCS 8.x gateway integrations with 0% transaction fees</li>
         <li>Tor-native payment routing, AES-256-GCM AAD view keys & 10-block reorg guard</li>
       </ul>
-      <p><sub><a href="https://ghostbill.org">Live Site</a> · <a href="https://ghostbill.org/demo">Live Demo</a> · <a href="https://ghostbill.org/pricing">Pricing</a> · <a href="https://ghostbill.org/security">Security</a> · <a href="https://github.com/gexiro-global/ghostbill">Repository</a></sub></p>
+      <p><sub><a href="https://ghostbill.org">Live Site</a> · <a href="https://ghostbill.org/demo">Live Demo</a> · <a href="https://ghostbill.org/pricing">Pricing</a> · <a href="https://ghostbill.org/security">Security</a> · <a href="https://pypi.org/project/ghostbill/">PyPI</a> · <a href="https://github.com/gexiro-global/ghostbill">Repository</a></sub></p>
     </td>
   </tr>
   <tr>
