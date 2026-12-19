@@ -25,7 +25,7 @@ We build privacy-first, zero-trust infrastructure engineered for extreme operati
     <td width="50%" valign="top">
       <h3><a href="https://zerocanary.com">ZeroCanary</a> <code>ZEROCANARY // CONTINUITY</code></h3>
       <p>
-        <img src="https://img.shields.io/badge/Release-v1.3.1-10B981?style=flat-square" alt="Release: v1.3.1">
+        <img src="https://img.shields.io/badge/Release-v1.3.2-10B981?style=flat-square" alt="Release: v1.3.2">
         <img src="https://img.shields.io/badge/Crypto-AES--256--GCM_%2B_600k_PBKDF2-C69B4B?style=flat-square" alt="AES-256-GCM">
         <img src="https://img.shields.io/badge/Recovery-Offline_.html-0284C7?style=flat-square" alt="Offline HTML Recovery">
       </p>
@@ -35,7 +35,7 @@ We build privacy-first, zero-trust infrastructure engineered for extreme operati
         <li>Dedicated Recipient Unlock Password + quiet 24h coercion protection cover note</li>
         <li>Standalone Offline Recovery Kit (<code>.html</code>) opens locally without internet + printable certificate</li>
       </ul>
-      <p><sub><a href="https://zerocanary.com">Live Platform</a> · <a href="https://github.com/gexiro-global/zerocanary">Public Spec</a> · <a href="https://zerocanary.com/press">Press &amp; Brand Kit</a> · <a href="https://www.linkedin.com/showcase/zerocanary/">LinkedIn</a></sub></p>
+      <p><sub><a href="https://zerocanary.com">Live Platform</a> · <a href="https://github.com/gexiro-global/zerocanary">Public Spec</a> · <a href="https://zerocanary.com/for-law-firms">Law Firms B2B</a> · <a href="https://zerocanary.com/press">Press &amp; Brand Kit</a> · <a href="https://www.linkedin.com/showcase/zerocanary/">LinkedIn</a></sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://ghostbill.org">GhostBill</a> <code>GHOSTBILL // XMR</code></h3>
