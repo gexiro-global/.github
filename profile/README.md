@@ -25,7 +25,7 @@ We build privacy-first, zero-trust infrastructure engineered for extreme operati
     <td width="50%" valign="top">
       <h3><a href="https://zerocanary.com">ZeroCanary</a> <code>ZEROCANARY // CONTINUITY</code></h3>
       <p>
-        <img src="https://img.shields.io/badge/Release-v1.3.0-10B981?style=flat-square" alt="Release: v1.3.0">
+        <img src="https://img.shields.io/badge/Release-v1.3.1-10B981?style=flat-square" alt="Release: v1.3.1">
         <img src="https://img.shields.io/badge/Crypto-AES--256--GCM_%2B_600k_PBKDF2-C69B4B?style=flat-square" alt="AES-256-GCM">
         <img src="https://img.shields.io/badge/Recovery-Offline_.html-0284C7?style=flat-square" alt="Offline HTML Recovery">
       </p>
