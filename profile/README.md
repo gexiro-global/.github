@@ -53,7 +53,7 @@ We build privacy-first, zero-trust infrastructure engineered for extreme operati
         <li>Official WooCommerce (HPOS/Blocks) & WHMCS 8.x gateway integrations with 0% transaction fees</li>
         <li>Tor-native payment routing, AES-256-GCM AAD view keys & 10-block reorg guard</li>
       </ul>
-      <p><sub><a href="https://ghostbill.org">Live Site</a> · <a href="https://ghostbill.org/demo">Live Demo</a> · <a href="https://ghostbill.org/pricing">Pricing</a> · <a href="https://ghostbill.org/security">Security</a> · <a href="https://pypi.org/project/ghostbill/">PyPI</a> · <a href="https://www.npmjs.com/package/@gexiro/ghostbill">npm</a> · <a href="https://github.com/gexiro-global/ghostbill">Repository</a></sub></p>
+      <p><sub><a href="https://ghostbill.org">Live Site</a> · <a href="https://ghostbill.org/demo">Live Demo</a> · <a href="https://ghostbill.org/pricing">Pricing</a> · <a href="https://ghostbill.org/security">Security</a> · <a href="https://ghostbill.org/press">Press Kit</a> · <a href="https://pypi.org/project/ghostbill/">PyPI</a> · <a href="https://www.npmjs.com/package/@gexiro/ghostbill">npm</a> · <a href="https://github.com/gexiro-global/ghostbill">Repository</a> · <a href="https://github.com/gexiro-global/ghostbill/discussions">Discussions</a></sub></p>
     </td>
   </tr>
   <tr>
