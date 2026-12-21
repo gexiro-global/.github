@@ -40,7 +40,7 @@ We build privacy-first, zero-trust infrastructure engineered for extreme operati
     <td width="50%" valign="top">
       <h3><a href="https://ghostbill.org">GhostBill</a> <code>GHOSTBILL // XMR</code></h3>
       <p>
-        <img src="https://img.shields.io/badge/Release-v1.3.0_GA-10B981?style=flat-square" alt="Release: v1.3.0 GA">
+        <img src="https://img.shields.io/badge/Release-v1.3.1-10B981?style=flat-square" alt="Release: v1.3.1">
         <img src="https://img.shields.io/pypi/v/ghostbill?style=flat-square&color=3B82F6&label=PyPI" alt="PyPI: ghostbill">
         <img src="https://img.shields.io/npm/v/%40gexiro%2Fghostbill?style=flat-square&color=CB3837&label=npm" alt="npm: @gexiro/ghostbill">
         <img src="https://img.shields.io/badge/Model-Open_Core_(AGPL--3.0)-00C2A8?style=flat-square" alt="Open Core AGPL-3.0">
