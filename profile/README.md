@@ -58,20 +58,6 @@ We build security tooling, self-hosted operational utilities, and developer soft
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://chimerascope.com">ChimeraScope</a> <code>CHIMERASCOPE // SEC-OPS</code></h3>
-      <p>
-        <img src="https://img.shields.io/badge/Status-Live-10B981?style=flat-square" alt="Status: Live">
-        <img src="https://img.shields.io/badge/SecOps-Attack_Surface-0284C7?style=flat-square" alt="Attack Surface">
-        <img src="https://img.shields.io/badge/Compliance-CRA%2FNIS2%2FDORA-6366F1?style=flat-square" alt="Regulatory Compliance">
-      </p>
-      <p><b>Security intelligence & attack surface compliance assessment platform.</b></p>
-      <ul>
-        <li>External attack surface discovery & risk analysis</li>
-        <li>Regulatory mapping across CRA, NIS2, ISO 27001, GDPR, DORA, and MiCA</li>
-        <li>Continuous vulnerability posture synthesis</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
       <h3><a href="https://xgatewayos.com">X-Gateway OS</a> <code>X-GATEWAY OS // XRPL</code></h3>
       <p>
         <img src="https://img.shields.io/badge/Status-Live-10B981?style=flat-square" alt="Status: Live">
@@ -85,8 +71,6 @@ We build security tooling, self-hosted operational utilities, and developer soft
         <li>Sovereign asset custody & institutional controls</li>
       </ul>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://exposcore.io">ExpoScore</a> <code>EXPOSCORE // PRIVACY</code></h3>
       <p>
@@ -101,6 +85,8 @@ We build security tooling, self-hosted operational utilities, and developer soft
         <li>Actionable data-leak mitigation strategies</li>
       </ul>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://gexaura.com">GexAura</a> <code>GEXAURA // AI</code></h3>
       <p>
@@ -115,9 +101,7 @@ We build security tooling, self-hosted operational utilities, and developer soft
         <li>Connects internal knowledge bases with workspace APIs and scoped access controls</li>
       </ul>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" colspan="2">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/gexiro-global/content-guardian-wp">Content Guardian</a> <code>CONTENT GUARDIAN // WP-SEC</code></h3>
       <p>
         <a href="https://github.com/gexiro-global/content-guardian-wp/releases/tag/v3.3.8"><img src="https://img.shields.io/badge/GitHub_Release-Free_v3.3.8-10B981?style=flat-square" alt="GitHub Release Free v3.3.8"></a>
