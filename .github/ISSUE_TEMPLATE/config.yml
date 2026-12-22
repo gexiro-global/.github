@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability reporting
+    url: https://github.com/gexiro-global
+    about: Never post secrets or exploit details in a public issue. Use the Security tab on the target repository for private vulnerability reporting.
