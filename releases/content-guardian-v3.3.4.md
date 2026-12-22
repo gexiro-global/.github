@@ -47,7 +47,6 @@ Adds automated bulk scraper and feed defense, AI training crawler protection, in
 
 - **Purchase, Free Download & Interactive WP-Admin Sandbox:** [https://gexiro.com/en/products/content-guardian-pro](https://gexiro.com/en/products/content-guardian-pro)
 - **Self-Service License & Seat Portal:** [https://gexiro.com/en/products/content-guardian-pro#manage](https://gexiro.com/en/products/content-guardian-pro#manage)
-- **External Attack-Surface & Compliance Visibility:** Pairs with [ChimeraScope](https://chimerascope.com) (`CRA`, `NIS2`, `DORA`, `ISO 27001`, `GDPR`).
 
 ---
 
