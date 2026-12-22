@@ -20,7 +20,7 @@
 - **Broad PHP 7.4–8.4 Compatibility:** Lowered minimum PHP requirement in **Gexiro Content Protection** (`gexiro-content-protection`) from PHP `8.2` to PHP `7.4` while retaining WordPress `6.2+` `%i` prepared SQL identifier protection.
 - **In-Dashboard Site Exposure Self-Audit (`0` External Requests):** Checks locally whether unauthenticated `/wp-json/wp/v2/posts`, WooCommerce Store API, and `/feed/` expose full article or catalog HTML, and records throttled local anonymized observations for automated scrapers and AI crawlers.
 - **Free Online WordPress Exposure Check:** Inspect any public WordPress or WooCommerce domain in 3 seconds with zero credentials or stored scan logs at [gexiro.com/en/tools/wordpress-exposure-check](https://gexiro.com/en/tools/wordpress-exposure-check).
-- **Seamless Free-to-Pro Upgrade:** Activating Content Guardian Pro preserves existing settings and anonymized local statistics and cleanly yields the Free plugin without class conflicts.
+- **Direct Free-to-Pro Upgrade:** Activating Content Guardian Pro preserves existing settings and anonymized local statistics and cleanly yields the Free plugin without class conflicts.
 
 ---
 
