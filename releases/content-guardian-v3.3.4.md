@@ -20,7 +20,7 @@
 - **Flexible Domain Seat Management:** Commercial plans (`1` / `5` / `25` domains) include instant self-service domain management and billing recovery via the online Customer Portal (`#manage`).
 - **Pre-Renewal Reminders & Clear Billing Control:** Automated advance email reminders are sent before annual subscription renewals with a 1-click link to manage or cancel renewal at any time.
 - **Local Protection Continuity (Pro Annual Plans):** If an annual subscription ends naturally, all local protection modules on the installed version remain active on your domains; an active subscription is required only for new software updates and priority support.
-- **Seamless Free-to-Pro Upgrade:** Installing Content Guardian Pro automatically preserves existing Gexiro Content Protection (Free) settings and cleanly deactivates the standalone Free plugin without database conflicts.
+- **Direct Free-to-Pro Upgrade:** Installing Content Guardian Pro automatically preserves existing Gexiro Content Protection (Free) settings and cleanly deactivates the standalone Free plugin without database conflicts.
 
 ---
 
