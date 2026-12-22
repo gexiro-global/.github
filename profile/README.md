@@ -105,7 +105,7 @@ We build security tooling, self-hosted operational utilities, and developer soft
       <h3><a href="https://gexaura.com">GexAura</a> <code>GEXAURA // AI</code></h3>
       <p>
         <img src="https://img.shields.io/badge/Status-Live-10B981?style=flat-square" alt="Status: Live">
-        <img src="https://img.shields.io/badge/AI-Clinical--Grade_Retrieval-059669?style=flat-square" alt="Clinical-Grade Retrieval">
+        <img src="https://img.shields.io/badge/AI-Retrieval--Augmented-059669?style=flat-square" alt="Retrieval-Augmented">
         <img src="https://img.shields.io/badge/Domain-Knowledge_Concierge-D97706?style=flat-square" alt="Knowledge Concierge">
       </p>
       <p><b>Retrieval-augmented concierge platform for structured knowledge search and workflow automation.</b></p>
